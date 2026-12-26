@@ -10,6 +10,6 @@ echo "REQUEST $NEXT_NO.."
 python crawler.py --start $LAST_NO >> crawler.log 2>&1
 
 git add .
-git commit -m "added this week $LEXT_NO data."
+git commit -m "added this week $NEXT_NO data."
 git push
 
